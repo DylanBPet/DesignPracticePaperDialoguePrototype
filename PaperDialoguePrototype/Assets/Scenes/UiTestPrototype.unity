@@ -269,7 +269,7 @@ GameObject:
   - component: {fileID: 363906298}
   - component: {fileID: 363906297}
   m_Layer: 5
-  m_Name: TextCanvas
+  m_Name: Example Dialogue
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -557,7 +557,7 @@ GameObject:
   - component: {fileID: 484222189}
   - component: {fileID: 484222188}
   m_Layer: 5
-  m_Name: FirstChoiceCanvas
+  m_Name: Choice Selection
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
