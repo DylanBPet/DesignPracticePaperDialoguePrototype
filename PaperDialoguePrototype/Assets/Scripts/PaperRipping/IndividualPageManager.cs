@@ -19,11 +19,15 @@ public class IndividualPageManager : MonoBehaviour
     private Vector2 mousePos;
 
     private bool isRipped = false;
-    public bool isBeingRipped = false;
+    [HideInInspector] public bool isBeingRipped = false;
 
     [HideInInspector] public Color hoverColour; //set from the OnHoverTracker Script
 
     public static IndividualPageManager activeRip;
+
+    public OnClickScript sceneChangeScript;
+
+    public string textOnPaper;
 
     void Start()
     {
@@ -86,6 +90,8 @@ public class IndividualPageManager : MonoBehaviour
     public void OnRipped()
     {
         //the thing that happends when ripped
+        //this will eventually be the dialogue manager
+        sceneChangeScript.SwitchBackToDialogue(this);
     }
 
     void OnDestory()

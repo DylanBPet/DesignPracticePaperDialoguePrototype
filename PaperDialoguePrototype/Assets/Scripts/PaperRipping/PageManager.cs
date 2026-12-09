@@ -4,9 +4,7 @@ using UnityEngine.Events;
 using UnityEngine.InputSystem;
 
 public class PageManager : MonoBehaviour
-{
-    public UnityEvent OnPageSelect;
-
+{ 
 
     void Start()
     {

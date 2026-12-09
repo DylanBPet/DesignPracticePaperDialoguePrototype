@@ -23,6 +23,10 @@ public class OnClickScript : MonoBehaviour
     public Vector2 mousePos;
 
     bool paperClickable = false;
+
+    public GameObject dialogueOptions;
+    public TextMeshProUGUI chosenPaperText;
+
     void Start()
     {
         backpackOrigin = backpack.transform.position;
@@ -107,6 +111,21 @@ public class OnClickScript : MonoBehaviour
         paper.SetActive(false);
         paperChoiceCanvas.SetActive(true);
 
+    }
+
+    public void SwitchBackToDialogue(IndividualPageManager chosenPaper)
+    {
+        //switch to the dialouge
+        paperChoiceCanvas.SetActive(false);
+        TextVisibleWithButtons();
+
+        chosenPaperText.text = chosenPaper.textOnPaper;
+    }
+
+    public void TextVisibleWithButtons()
+    {
+        textCanvas.SetActive(true);
+        dialogueOptions.SetActive(true);
     }
 
 }
